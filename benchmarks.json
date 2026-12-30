@@ -1,0 +1,629 @@
+{
+  "benchmark_date_utc" : "2026-12-30T10:00:19Z",
+  "benchmarks" : [
+    {
+      "compression" : {
+        "dense_1bit_bytes" : 32768,
+        "dense_1byte_bytes" : 262144,
+        "level_breakdown" : [
+          {
+            "dag_unique_nodes" : 1,
+            "dedup_ratio" : 1,
+            "depth" : 0,
+            "svo_nodes" : 1
+          },
+          {
+            "dag_unique_nodes" : 8,
+            "dedup_ratio" : 1,
+            "depth" : 1,
+            "svo_nodes" : 8
+          },
+          {
+            "dag_unique_nodes" : 15,
+            "dedup_ratio" : 4,
+            "depth" : 2,
+            "svo_nodes" : 60
+          },
+          {
+            "dag_unique_nodes" : 41,
+            "dedup_ratio" : 10.2683,
+            "depth" : 3,
+            "svo_nodes" : 421
+          },
+          {
+            "dag_unique_nodes" : 100,
+            "dedup_ratio" : 12.609999999999999,
+            "depth" : 4,
+            "svo_nodes" : 1261
+          },
+          {
+            "dag_unique_nodes" : 32,
+            "dedup_ratio" : 143.03129999999999,
+            "depth" : 5,
+            "svo_nodes" : 4577
+          }
+        ],
+        "round_trip_decompression_mismatches" : 0,
+        "svdag_bytes" : 3920,
+        "svdag_total_words" : 980,
+        "svdag_unique_internal_nodes" : 165,
+        "svdag_unique_leaf_nodes" : 32,
+        "svdag_unique_nodes" : 197,
+        "svdag_vs_dense_1bit_ratio" : 8.3591999999999995,
+        "svdag_vs_dense_1byte_ratio" : 66.873500000000007,
+        "svdag_vs_svo_byte_ratio" : 12.9133,
+        "svdag_vs_svo_node_ratio" : 32.1218,
+        "svo_bytes" : 50620,
+        "svo_internal_nodes" : 1751,
+        "svo_leaf_nodes" : 4577,
+        "svo_total_nodes" : 6328,
+        "svo_vs_dense_1bit_ratio" : 0.64729999999999999
+      },
+      "cpu_build" : {
+        "scene_gen_ms" : 3.798,
+        "svdag_build_ms" : 1.28
+      },
+      "fill_ratio_pct" : 12.529400000000001,
+      "gpu_raymarch" : {
+        "dense_median_gpu_ms" : 2.4152999999999998,
+        "dense_median_wall_ms" : 2.7189000000000001,
+        "dense_mrays_per_sec" : 108.54000000000001,
+        "gpu_speedup_svdag_vs_dense" : 0.89929999999999999,
+        "max_dense_steps" : 143,
+        "max_svdag_steps" : 77,
+        "mean_dense_steps_per_ray" : 32.970399999999998,
+        "mean_step_reduction_ratio" : 1.6264000000000001,
+        "mean_svdag_steps_per_ray" : 20.272500000000001,
+        "svdag_median_gpu_ms" : 2.6856,
+        "svdag_median_wall_ms" : 3.1331000000000002,
+        "svdag_mrays_per_sec" : 97.609999999999999
+      },
+      "grid_dim" : 64,
+      "max_depth" : 6,
+      "parity" : {
+        "dense_hits" : 233241,
+        "false_hits" : 0,
+        "false_misses" : 0,
+        "max_abs_t_error" : 0,
+        "nan_or_inf_count" : 0,
+        "normal_mismatches" : 0,
+        "svdag_hits" : 233241,
+        "total_rays" : 262144,
+        "voxel_coord_mismatches" : 0
+      },
+      "scene" : "colonnade",
+      "solid_voxels" : 32845,
+      "total_voxels" : 262144
+    },
+    {
+      "compression" : {
+        "dense_1bit_bytes" : 262144,
+        "dense_1byte_bytes" : 2097152,
+        "level_breakdown" : [
+          {
+            "dag_unique_nodes" : 1,
+            "dedup_ratio" : 1,
+            "depth" : 0,
+            "svo_nodes" : 1
+          },
+          {
+            "dag_unique_nodes" : 8,
+            "dedup_ratio" : 1,
+            "depth" : 1,
+            "svo_nodes" : 8
+          },
+          {
+            "dag_unique_nodes" : 15,
+            "dedup_ratio" : 4,
+            "depth" : 2,
+            "svo_nodes" : 60
+          },
+          {
+            "dag_unique_nodes" : 46,
+            "dedup_ratio" : 9.1738999999999997,
+            "depth" : 3,
+            "svo_nodes" : 422
+          },
+          {
+            "dag_unique_nodes" : 136,
+            "dedup_ratio" : 9.3455999999999992,
+            "depth" : 4,
+            "svo_nodes" : 1271
+          },
+          {
+            "dag_unique_nodes" : 226,
+            "dedup_ratio" : 21.327400000000001,
+            "depth" : 5,
+            "svo_nodes" : 4820
+          },
+          {
+            "dag_unique_nodes" : 43,
+            "dedup_ratio" : 811.53489999999999,
+            "depth" : 6,
+            "svo_nodes" : 34896
+          }
+        ],
+        "round_trip_decompression_mismatches" : 0,
+        "svdag_bytes" : 10000,
+        "svdag_total_words" : 2500,
+        "svdag_unique_internal_nodes" : 432,
+        "svdag_unique_leaf_nodes" : 43,
+        "svdag_unique_nodes" : 475,
+        "svdag_vs_dense_1bit_ratio" : 26.214400000000001,
+        "svdag_vs_dense_1byte_ratio" : 209.71520000000001,
+        "svdag_vs_svo_byte_ratio" : 33.182000000000002,
+        "svdag_vs_svo_node_ratio" : 87.322100000000006,
+        "svo_bytes" : 331820,
+        "svo_internal_nodes" : 6582,
+        "svo_leaf_nodes" : 34896,
+        "svo_total_nodes" : 41478,
+        "svo_vs_dense_1bit_ratio" : 0.79000000000000004
+      },
+      "cpu_build" : {
+        "scene_gen_ms" : 31.875,
+        "svdag_build_ms" : 6.2268999999999997
+      },
+      "fill_ratio_pct" : 12.492699999999999,
+      "gpu_raymarch" : {
+        "dense_median_gpu_ms" : 4.3516000000000004,
+        "dense_median_wall_ms" : 4.7260999999999997,
+        "dense_mrays_per_sec" : 60.240000000000002,
+        "gpu_speedup_svdag_vs_dense" : 1.5179,
+        "max_dense_steps" : 285,
+        "max_svdag_steps" : 92,
+        "mean_dense_steps_per_ray" : 65.225099999999998,
+        "mean_step_reduction_ratio" : 3.0213000000000001,
+        "mean_svdag_steps_per_ray" : 21.5883,
+        "svdag_median_gpu_ms" : 2.8668999999999998,
+        "svdag_median_wall_ms" : 3.3311000000000002,
+        "svdag_mrays_per_sec" : 91.439999999999998
+      },
+      "grid_dim" : 128,
+      "max_depth" : 7,
+      "parity" : {
+        "dense_hits" : 232879,
+        "false_hits" : 0,
+        "false_misses" : 0,
+        "max_abs_t_error" : 0,
+        "nan_or_inf_count" : 0,
+        "normal_mismatches" : 0,
+        "svdag_hits" : 232879,
+        "total_rays" : 262144,
+        "voxel_coord_mismatches" : 0
+      },
+      "scene" : "colonnade",
+      "solid_voxels" : 261990,
+      "total_voxels" : 2097152
+    },
+    {
+      "compression" : {
+        "dense_1bit_bytes" : 2097152,
+        "dense_1byte_bytes" : 16777216,
+        "level_breakdown" : [
+          {
+            "dag_unique_nodes" : 1,
+            "dedup_ratio" : 1,
+            "depth" : 0,
+            "svo_nodes" : 1
+          },
+          {
+            "dag_unique_nodes" : 8,
+            "dedup_ratio" : 1,
+            "depth" : 1,
+            "svo_nodes" : 8
+          },
+          {
+            "dag_unique_nodes" : 15,
+            "dedup_ratio" : 4,
+            "depth" : 2,
+            "svo_nodes" : 60
+          },
+          {
+            "dag_unique_nodes" : 46,
+            "dedup_ratio" : 9.1738999999999997,
+            "depth" : 3,
+            "svo_nodes" : 422
+          },
+          {
+            "dag_unique_nodes" : 134,
+            "dedup_ratio" : 9.4850999999999992,
+            "depth" : 4,
+            "svo_nodes" : 1271
+          },
+          {
+            "dag_unique_nodes" : 311,
+            "dedup_ratio" : 15.5177,
+            "depth" : 5,
+            "svo_nodes" : 4826
+          },
+          {
+            "dag_unique_nodes" : 229,
+            "dedup_ratio" : 153.84719999999999,
+            "depth" : 6,
+            "svo_nodes" : 35231
+          },
+          {
+            "dag_unique_nodes" : 35,
+            "dedup_ratio" : 7741.7429000000002,
+            "depth" : 7,
+            "svo_nodes" : 270961
+          }
+        ],
+        "round_trip_decompression_mismatches" : 0,
+        "svdag_bytes" : 18304,
+        "svdag_total_words" : 4576,
+        "svdag_unique_internal_nodes" : 744,
+        "svdag_unique_leaf_nodes" : 35,
+        "svdag_unique_nodes" : 779,
+        "svdag_vs_dense_1bit_ratio" : 114.57340000000001,
+        "svdag_vs_dense_1byte_ratio" : 916.5874,
+        "svdag_vs_svo_byte_ratio" : 136.70429999999999,
+        "svdag_vs_svo_node_ratio" : 401.51479999999998,
+        "svo_bytes" : 2502236,
+        "svo_internal_nodes" : 41819,
+        "svo_leaf_nodes" : 270961,
+        "svo_total_nodes" : 312780,
+        "svo_vs_dense_1bit_ratio" : 0.83809999999999996
+      },
+      "cpu_build" : {
+        "scene_gen_ms" : 234.56999999999999,
+        "svdag_build_ms" : 47.2029
+      },
+      "fill_ratio_pct" : 12.539099999999999,
+      "gpu_raymarch" : {
+        "dense_median_gpu_ms" : 8.4713999999999992,
+        "dense_median_wall_ms" : 8.8469999999999995,
+        "dense_mrays_per_sec" : 30.940000000000001,
+        "gpu_speedup_svdag_vs_dense" : 2.7395,
+        "max_dense_steps" : 569,
+        "max_svdag_steps" : 101,
+        "mean_dense_steps_per_ray" : 129.5044,
+        "mean_step_reduction_ratio" : 5.7251000000000003,
+        "mean_svdag_steps_per_ray" : 22.6204,
+        "svdag_median_gpu_ms" : 3.0922999999999998,
+        "svdag_median_wall_ms" : 3.3919999999999999,
+        "svdag_mrays_per_sec" : 84.769999999999996
+      },
+      "grid_dim" : 256,
+      "max_depth" : 8,
+      "parity" : {
+        "dense_hits" : 232797,
+        "false_hits" : 0,
+        "false_misses" : 0,
+        "max_abs_t_error" : 0,
+        "nan_or_inf_count" : 0,
+        "normal_mismatches" : 0,
+        "svdag_hits" : 232797,
+        "total_rays" : 262144,
+        "voxel_coord_mismatches" : 0
+      },
+      "scene" : "colonnade",
+      "solid_voxels" : 2103709,
+      "total_voxels" : 16777216
+    },
+    {
+      "compression" : {
+        "dense_1bit_bytes" : 32768,
+        "dense_1byte_bytes" : 262144,
+        "level_breakdown" : [
+          {
+            "dag_unique_nodes" : 1,
+            "dedup_ratio" : 1,
+            "depth" : 0,
+            "svo_nodes" : 1
+          },
+          {
+            "dag_unique_nodes" : 8,
+            "dedup_ratio" : 1,
+            "depth" : 1,
+            "svo_nodes" : 8
+          },
+          {
+            "dag_unique_nodes" : 52,
+            "dedup_ratio" : 1.2307999999999999,
+            "depth" : 2,
+            "svo_nodes" : 64
+          },
+          {
+            "dag_unique_nodes" : 9,
+            "dedup_ratio" : 21.777799999999999,
+            "depth" : 3,
+            "svo_nodes" : 196
+          },
+          {
+            "dag_unique_nodes" : 65,
+            "dedup_ratio" : 21.907699999999998,
+            "depth" : 4,
+            "svo_nodes" : 1424
+          },
+          {
+            "dag_unique_nodes" : 72,
+            "dedup_ratio" : 120.7778,
+            "depth" : 5,
+            "svo_nodes" : 8696
+          }
+        ],
+        "round_trip_decompression_mismatches" : 0,
+        "svdag_bytes" : 3684,
+        "svdag_total_words" : 921,
+        "svdag_unique_internal_nodes" : 135,
+        "svdag_unique_leaf_nodes" : 72,
+        "svdag_unique_nodes" : 207,
+        "svdag_vs_dense_1bit_ratio" : 8.8947000000000003,
+        "svdag_vs_dense_1byte_ratio" : 71.157399999999996,
+        "svdag_vs_svo_byte_ratio" : 22.559200000000001,
+        "svdag_vs_svo_node_ratio" : 50.188400000000001,
+        "svo_bytes" : 83108,
+        "svo_internal_nodes" : 1693,
+        "svo_leaf_nodes" : 8696,
+        "svo_total_nodes" : 10389,
+        "svo_vs_dense_1bit_ratio" : 0.39429999999999998
+      },
+      "cpu_build" : {
+        "scene_gen_ms" : 5.9409999999999998,
+        "svdag_build_ms" : 1.1599999999999999
+      },
+      "fill_ratio_pct" : 16.146899999999999,
+      "gpu_raymarch" : {
+        "dense_median_gpu_ms" : 1.7929999999999999,
+        "dense_median_wall_ms" : 2.0829,
+        "dense_mrays_per_sec" : 146.19999999999999,
+        "gpu_speedup_svdag_vs_dense" : 1.4468000000000001,
+        "max_dense_steps" : 91,
+        "max_svdag_steps" : 64,
+        "mean_dense_steps_per_ray" : 28.9468,
+        "mean_step_reduction_ratio" : 2.5387,
+        "mean_svdag_steps_per_ray" : 11.401999999999999,
+        "svdag_median_gpu_ms" : 1.2393000000000001,
+        "svdag_median_wall_ms" : 1.5210999999999999,
+        "svdag_mrays_per_sec" : 211.53
+      },
+      "grid_dim" : 64,
+      "max_depth" : 6,
+      "parity" : {
+        "dense_hits" : 220621,
+        "false_hits" : 0,
+        "false_misses" : 0,
+        "max_abs_t_error" : 0,
+        "nan_or_inf_count" : 0,
+        "normal_mismatches" : 0,
+        "svdag_hits" : 220621,
+        "total_rays" : 262144,
+        "voxel_coord_mismatches" : 0
+      },
+      "scene" : "menger",
+      "solid_voxels" : 42328,
+      "total_voxels" : 262144
+    },
+    {
+      "compression" : {
+        "dense_1bit_bytes" : 262144,
+        "dense_1byte_bytes" : 2097152,
+        "level_breakdown" : [
+          {
+            "dag_unique_nodes" : 1,
+            "dedup_ratio" : 1,
+            "depth" : 0,
+            "svo_nodes" : 1
+          },
+          {
+            "dag_unique_nodes" : 8,
+            "dedup_ratio" : 1,
+            "depth" : 1,
+            "svo_nodes" : 8
+          },
+          {
+            "dag_unique_nodes" : 52,
+            "dedup_ratio" : 1.2307999999999999,
+            "depth" : 2,
+            "svo_nodes" : 64
+          },
+          {
+            "dag_unique_nodes" : 9,
+            "dedup_ratio" : 21.777799999999999,
+            "depth" : 3,
+            "svo_nodes" : 196
+          },
+          {
+            "dag_unique_nodes" : 65,
+            "dedup_ratio" : 21.907699999999998,
+            "depth" : 4,
+            "svo_nodes" : 1424
+          },
+          {
+            "dag_unique_nodes" : 367,
+            "dedup_ratio" : 25.482299999999999,
+            "depth" : 5,
+            "svo_nodes" : 9352
+          },
+          {
+            "dag_unique_nodes" : 63,
+            "dedup_ratio" : 942.73019999999997,
+            "depth" : 6,
+            "svo_nodes" : 59392
+          }
+        ],
+        "round_trip_decompression_mismatches" : 0,
+        "svdag_bytes" : 14396,
+        "svdag_total_words" : 3599,
+        "svdag_unique_internal_nodes" : 502,
+        "svdag_unique_leaf_nodes" : 63,
+        "svdag_unique_nodes" : 565,
+        "svdag_vs_dense_1bit_ratio" : 18.209499999999998,
+        "svdag_vs_dense_1byte_ratio" : 145.67599999999999,
+        "svdag_vs_svo_byte_ratio" : 39.142299999999999,
+        "svdag_vs_svo_node_ratio" : 124.6673,
+        "svo_bytes" : 563492,
+        "svo_internal_nodes" : 11045,
+        "svo_leaf_nodes" : 59392,
+        "svo_total_nodes" : 70437,
+        "svo_vs_dense_1bit_ratio" : 0.4652
+      },
+      "cpu_build" : {
+        "scene_gen_ms" : 30.285,
+        "svdag_build_ms" : 5.9160000000000004
+      },
+      "fill_ratio_pct" : 14.127700000000001,
+      "gpu_raymarch" : {
+        "dense_median_gpu_ms" : 3.2193000000000001,
+        "dense_median_wall_ms" : 3.5299999999999998,
+        "dense_mrays_per_sec" : 81.430000000000007,
+        "gpu_speedup_svdag_vs_dense" : 2.1701999999999999,
+        "max_dense_steps" : 167,
+        "max_svdag_steps" : 67,
+        "mean_dense_steps_per_ray" : 56.839300000000001,
+        "mean_step_reduction_ratio" : 4.4280999999999997,
+        "mean_svdag_steps_per_ray" : 12.836,
+        "svdag_median_gpu_ms" : 1.4834000000000001,
+        "svdag_median_wall_ms" : 1.7799,
+        "svdag_mrays_per_sec" : 176.72
+      },
+      "grid_dim" : 128,
+      "max_depth" : 7,
+      "parity" : {
+        "dense_hits" : 221506,
+        "false_hits" : 0,
+        "false_misses" : 0,
+        "max_abs_t_error" : 0,
+        "nan_or_inf_count" : 0,
+        "normal_mismatches" : 0,
+        "svdag_hits" : 221506,
+        "total_rays" : 262144,
+        "voxel_coord_mismatches" : 0
+      },
+      "scene" : "menger",
+      "solid_voxels" : 296280,
+      "total_voxels" : 2097152
+    },
+    {
+      "compression" : {
+        "dense_1bit_bytes" : 2097152,
+        "dense_1byte_bytes" : 16777216,
+        "level_breakdown" : [
+          {
+            "dag_unique_nodes" : 1,
+            "dedup_ratio" : 1,
+            "depth" : 0,
+            "svo_nodes" : 1
+          },
+          {
+            "dag_unique_nodes" : 8,
+            "dedup_ratio" : 1,
+            "depth" : 1,
+            "svo_nodes" : 8
+          },
+          {
+            "dag_unique_nodes" : 52,
+            "dedup_ratio" : 1.2307999999999999,
+            "depth" : 2,
+            "svo_nodes" : 64
+          },
+          {
+            "dag_unique_nodes" : 9,
+            "dedup_ratio" : 21.777799999999999,
+            "depth" : 3,
+            "svo_nodes" : 196
+          },
+          {
+            "dag_unique_nodes" : 65,
+            "dedup_ratio" : 21.907699999999998,
+            "depth" : 4,
+            "svo_nodes" : 1424
+          },
+          {
+            "dag_unique_nodes" : 434,
+            "dedup_ratio" : 22.562200000000001,
+            "depth" : 5,
+            "svo_nodes" : 9792
+          },
+          {
+            "dag_unique_nodes" : 895,
+            "dedup_ratio" : 78.337400000000002,
+            "depth" : 6,
+            "svo_nodes" : 70112
+          },
+          {
+            "dag_unique_nodes" : 63,
+            "dedup_ratio" : 6764.4444000000003,
+            "depth" : 7,
+            "svo_nodes" : 426160
+          }
+        ],
+        "round_trip_decompression_mismatches" : 0,
+        "svdag_bytes" : 42048,
+        "svdag_total_words" : 10512,
+        "svdag_unique_internal_nodes" : 1464,
+        "svdag_unique_leaf_nodes" : 63,
+        "svdag_unique_nodes" : 1527,
+        "svdag_vs_dense_1bit_ratio" : 49.8752,
+        "svdag_vs_dense_1byte_ratio" : 399.00150000000002,
+        "svdag_vs_svo_byte_ratio" : 96.605099999999993,
+        "svdag_vs_svo_node_ratio" : 332.51929999999999,
+        "svo_bytes" : 4062052,
+        "svo_internal_nodes" : 81597,
+        "svo_leaf_nodes" : 426160,
+        "svo_total_nodes" : 507757,
+        "svo_vs_dense_1bit_ratio" : 0.51629999999999998
+      },
+      "cpu_build" : {
+        "scene_gen_ms" : 218.6249,
+        "svdag_build_ms" : 44.759999999999998
+      },
+      "fill_ratio_pct" : 15.767799999999999,
+      "gpu_raymarch" : {
+        "dense_median_gpu_ms" : 6.1748000000000003,
+        "dense_median_wall_ms" : 6.4650999999999996,
+        "dense_mrays_per_sec" : 42.450000000000003,
+        "gpu_speedup_svdag_vs_dense" : 3.4883999999999999,
+        "max_dense_steps" : 305,
+        "max_svdag_steps" : 96,
+        "mean_dense_steps_per_ray" : 112.39100000000001,
+        "mean_step_reduction_ratio" : 7.9767000000000001,
+        "mean_svdag_steps_per_ray" : 14.09,
+        "svdag_median_gpu_ms" : 1.7701,
+        "svdag_median_wall_ms" : 2.0541,
+        "svdag_mrays_per_sec" : 148.09999999999999
+      },
+      "grid_dim" : 256,
+      "max_depth" : 8,
+      "parity" : {
+        "dense_hits" : 221516,
+        "false_hits" : 0,
+        "false_misses" : 0,
+        "max_abs_t_error" : 0,
+        "nan_or_inf_count" : 0,
+        "normal_mismatches" : 0,
+        "svdag_hits" : 221516,
+        "total_rays" : 262144,
+        "voxel_coord_mismatches" : 0
+      },
+      "scene" : "menger",
+      "solid_voxels" : 2645400,
+      "total_voxels" : 16777216
+    }
+  ],
+  "configuration" : {
+    "ray_resolution" : [
+      512,
+      512
+    ],
+    "resolutions" : [
+      64,
+      128,
+      256
+    ],
+    "scenes" : [
+      "colonnade",
+      "menger"
+    ],
+    "timed_runs" : 30,
+    "total_rays_per_dispatch" : 262144,
+    "warmup_runs" : 5
+  },
+  "hardware" : {
+    "gpu_name" : "Intel(R) Iris(TM) Graphics 6000",
+    "has_unified_memory" : true,
+    "is_low_power" : true,
+    "max_threads_per_threadgroup" : 1024
+  }
+}
